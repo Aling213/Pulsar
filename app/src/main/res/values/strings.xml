@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Pleasure Pulse</string>
+    <string name="add_session">Добавить запись</string>
+    <string name="session_history">История</string>
+    <string name="stats_title">Статистика</string>
+    <string name="recommendations_title">Поддержка и идеи</string>
+</resources>
